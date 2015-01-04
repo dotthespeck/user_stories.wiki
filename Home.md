@@ -13,8 +13,8 @@ Allison's take on table associations:
 <p>story_type string</p>
 
 <h1>table: up_votes</h1>
-<p>t.story_id int</p>
-<p>t.ip_adress string(includes .’s)</p>
+<p>story_id int</p>
+<p>ip_adress string(includes .’s)</p>
 
 <h1>Associations</h1>
 <p>association:  upvotes belong_to stories</p>
