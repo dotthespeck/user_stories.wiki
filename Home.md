@@ -7,10 +7,10 @@ part string
 part_type string
 we can use find_by to find all of the stories with that part type and then shuffle them and choose one.
 
-table: saved_stories
-id int
-story string
-story_type string
+<p>table: saved_stories</p>
+<p>id int</p>
+<p>story string</p>
+<p>story_type string</p>
 
 table: up_votes
 t.story_id int
