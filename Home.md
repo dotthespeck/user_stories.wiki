@@ -16,6 +16,7 @@ Allison's take on table associations:
 <p>t.story_id int</p>
 <p>t.ip_adress string(includes .’s)</p>
 
+<h1>Associations</h1>
 <p>association:  upvotes belong_to stories</p>
 <p>association: story has_many upvotes</p>
 <p>story parts doesn't need any association</p>
